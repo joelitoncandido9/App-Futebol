@@ -1,414 +1,1470 @@
 {
-  "generated_at": "2026-12-11T02:22:25.325123",
-  "match_date": "2026-12-11",
-  "total_matches": 51,
+  "generated_at": "2026-12-12T02:13:05.603120",
+  "match_date": "2026-12-12",
+  "total_matches": 183,
   "predictions": [
     {
-      "event_id": 654838,
-      "home_team": "Mushuc Runa SC",
-      "away_team": "Deportivo Cuenca",
+      "event_id": 656668,
+      "home_team": "New England Revolution",
+      "away_team": "Charlotte FC",
       "league": "",
-      "match_date": "2026-12-11T20:30:00+00:00",
+      "match_date": "2026-12-12T23:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 215591,
-      "home_team": "Académico Viseu FC",
-      "away_team": "FC Arouca",
+      "event_id": 657128,
+      "home_team": "Rosario Central",
+      "away_team": "River Plate",
       "league": "",
-      "match_date": "2026-12-11T20:15:00+00:00",
+      "match_date": "2026-12-12T22:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 656086,
-      "home_team": "Paris FC",
-      "away_team": "Olympique de Marseille",
+      "event_id": 654839,
+      "home_team": "Orense SC",
+      "away_team": "Manta FC",
       "league": "",
-      "match_date": "2026-12-11T20:00:00+00:00",
+      "match_date": "2026-12-12T21:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 655578,
-      "home_team": "Wydad Sportive Témara",
-      "away_team": "Fath Union Sport",
+      "event_id": 654837,
+      "home_team": "Delfín",
+      "away_team": "Técnico Universitario",
       "league": "",
-      "match_date": "2026-12-11T20:00:00+00:00",
+      "match_date": "2026-12-12T21:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 215672,
-      "home_team": "Elche",
-      "away_team": "Sevilla",
+      "event_id": 215597,
+      "home_team": "Gil Vicente",
+      "away_team": "Sporting CP",
       "league": "",
-      "match_date": "2026-12-11T20:00:00+00:00",
+      "match_date": "2026-12-12T20:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 214215,
-      "home_team": "Bolton Wanderers",
-      "away_team": "Wrexham",
-      "league": "",
-      "match_date": "2026-12-11T20:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 212837,
-      "home_team": "KRC Genk",
-      "away_team": "Oud-Heverlee Leuven",
-      "league": "",
-      "match_date": "2026-12-11T19:45:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 210555,
-      "home_team": "AJ Auxerre",
-      "away_team": "Toulouse",
-      "league": "",
-      "match_date": "2026-12-11T19:45:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 210206,
-      "home_team": "Udinese",
-      "away_team": "Frosinone",
-      "league": "",
-      "match_date": "2026-12-11T19:45:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 606815,
-      "home_team": "US Salernitana 1919",
-      "away_team": "Audace Cerignola",
-      "league": "",
-      "match_date": "2026-12-11T19:30:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 606814,
-      "home_team": "FC Crotone",
-      "away_team": "Scafatese",
-      "league": "",
-      "match_date": "2026-12-11T19:30:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 214953,
-      "home_team": "Almería",
-      "away_team": "Albacete Balompié",
-      "league": "",
-      "match_date": "2026-12-11T19:30:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 213780,
-      "home_team": "Hamburger SV",
-      "away_team": "FC Schalke 04",
-      "league": "",
-      "match_date": "2026-12-11T19:30:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 211988,
-      "home_team": "Legia Warszawa",
-      "away_team": "Pogoń Szczecin",
-      "league": "",
-      "match_date": "2026-12-11T19:30:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 655738,
-      "home_team": "Tottenham FC",
-      "away_team": "Charlton Athletic WFC",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 655737,
-      "home_team": "Everton",
-      "away_team": "Arsenal",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649558,
-      "home_team": "Vitesse",
-      "away_team": "Helmond Sport",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649557,
-      "home_team": "TOP Oss",
-      "away_team": "FC Eindhoven",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649556,
-      "home_team": "Roda JC Kerkrade",
-      "away_team": "FC Den Bosch",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649555,
-      "home_team": "Jong FC Utrecht",
-      "away_team": "RKC Waalwijk",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649554,
-      "home_team": "Jong Ajax",
-      "away_team": "MVV Maastricht",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649553,
-      "home_team": "Jong AZ Alkmaar",
-      "away_team": "NAC Breda",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649552,
-      "home_team": "Heracles Almelo",
-      "away_team": "FC Volendam",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649551,
-      "home_team": "FC Emmen",
-      "away_team": "Jong PSV Eindhoven",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649550,
-      "home_team": "De Graafschap",
-      "away_team": "FC Dordrecht",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 649549,
-      "home_team": "Almere City FC",
-      "away_team": "VVV-Venlo",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 603967,
-      "home_team": "Royal Excelsior Virton",
-      "away_team": "RFC Liège",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 603966,
-      "home_team": "KAS Eupen",
-      "away_team": "KAA Gent Reserve U23",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 580604,
-      "home_team": "US Boulogne Côte-d'Opale",
-      "away_team": "Rodez AF",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 580603,
-      "home_team": "Stade Lavallois",
-      "away_team": "USL Dunkerque",
-      "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 580599,
+      "event_id": 656091,
       "home_team": "Nantes",
-      "away_team": "Annecy FC",
+      "away_team": "OL Lyonnes",
       "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
+      "match_date": "2026-12-12T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 580598,
-      "home_team": "Nancy",
-      "away_team": "Clermont Foot",
+      "event_id": 655581,
+      "home_team": "CODM Meknès",
+      "away_team": "Raja Club Athletic",
       "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
+      "match_date": "2026-12-12T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 580596,
-      "home_team": "Guingamp",
-      "away_team": "Dijon",
+      "event_id": 215676,
+      "home_team": "Real Betis",
+      "away_team": "Real Racing Club",
       "league": "",
-      "match_date": "2026-12-11T19:00:00+00:00",
+      "match_date": "2026-12-12T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 603833,
-      "home_team": "SC Austria Lustenau",
-      "away_team": "TSV Hartberg",
+      "event_id": 214959,
+      "home_team": "UD Las Palmas",
+      "away_team": "Celta Fortuna",
       "league": "",
-      "match_date": "2026-12-11T18:30:00+00:00",
+      "match_date": "2026-12-12T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 655577,
-      "home_team": "Kawkab Athletic Club Marrakech",
-      "away_team": "Moghreb Atlético Tetuán",
+      "event_id": 210939,
+      "home_team": "PEC Zwolle",
+      "away_team": "Excelsior",
       "league": "",
-      "match_date": "2026-12-11T18:00:00+00:00",
+      "match_date": "2026-12-12T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 220933,
-      "home_team": "CD Mafra",
-      "away_team": "Lusitano Ginásio Clube",
+      "event_id": 212843,
+      "home_team": "SV Zulte Waregem",
+      "away_team": "Standard Liège",
       "league": "",
-      "match_date": "2026-12-11T18:00:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 214673,
-      "home_team": "FC Universitatea Cluj",
-      "away_team": "CFR 1907 Cluj",
+      "event_id": 212842,
+      "home_team": "SK Beveren",
+      "away_team": "Cercle Brugge",
       "league": "",
-      "match_date": "2026-12-11T18:00:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 655920,
-      "home_team": "FC Bayern München",
-      "away_team": "1. FC Nürnberg",
+      "event_id": 210561,
+      "home_team": "Stade Brestois",
+      "away_team": "Troyes",
       "league": "",
-      "match_date": "2026-12-11T17:30:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 654347,
-      "home_team": "Al-Ittihad",
-      "away_team": "Al-Ahli",
+      "event_id": 210558,
+      "home_team": "OGC Nice",
+      "away_team": "RC Lens",
       "league": "",
-      "match_date": "2026-12-11T17:30:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 602750,
-      "home_team": "Arminia Bielefeld",
-      "away_team": "1. FC Kaiserslautern",
+      "event_id": 210556,
+      "home_team": "Le Havre",
+      "away_team": "Le Mans",
       "league": "",
-      "match_date": "2026-12-11T17:30:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 602749,
-      "home_team": "1. FC Magdeburg",
-      "away_team": "1. FC Nürnberg",
+      "event_id": 210554,
+      "home_team": "Angers",
+      "away_team": "RC Strasbourg",
       "league": "",
-      "match_date": "2026-12-11T17:30:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 643279,
-      "home_team": "Antalyaspor",
-      "away_team": "Manisa FK",
+      "event_id": 210199,
+      "home_team": "Como",
+      "away_team": "Bologna",
       "league": "",
-      "match_date": "2026-12-11T17:00:00+00:00",
+      "match_date": "2026-12-12T19:45:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 216081,
-      "home_team": "Çorum FK",
-      "away_team": "Amedspor",
+      "event_id": 602754,
+      "home_team": "SG Dynamo Dresden",
+      "away_team": "Energie Cottbus",
       "league": "",
-      "match_date": "2026-12-11T17:00:00+00:00",
+      "match_date": "2026-12-12T19:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 211993,
-      "home_team": "Wisła Płock",
-      "away_team": "Raków Częstochowa",
+      "event_id": 602374,
+      "home_team": "BSC Young Boys",
+      "away_team": "FC Lausanne-Sport",
       "league": "",
-      "match_date": "2026-12-11T17:00:00+00:00",
+      "match_date": "2026-12-12T19:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 604655,
-      "home_team": "Shooting Stars",
-      "away_team": "Niger Tornadoes",
+      "event_id": 215334,
+      "home_team": "Deportivo Alavés",
+      "away_team": "Real Madrid",
       "league": "",
-      "match_date": "2026-12-11T15:00:00+00:00",
+      "match_date": "2026-12-12T19:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 604272,
-      "home_team": "Interclube Luanda",
-      "away_team": "FC Cabinda",
+      "event_id": 211994,
+      "home_team": "Śląsk Wrocław",
+      "away_team": "Górnik Zabrze",
       "league": "",
-      "match_date": "2026-12-11T15:00:00+00:00",
+      "match_date": "2026-12-12T19:15:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 654222,
-      "home_team": "Al-Kholood",
-      "away_team": "Al-Hilal",
+      "event_id": 603970,
+      "home_team": "Royal Francs Borains",
+      "away_team": "Patro Eisden Maasmechelen",
       "league": "",
-      "match_date": "2026-12-11T14:50:00+00:00",
+      "match_date": "2026-12-12T19:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 654346,
-      "home_team": "Al-Qadsiah",
-      "away_team": "Al-Fateh",
+      "event_id": 580597,
+      "home_team": "Metz",
+      "away_team": "Stade de Reims",
       "league": "",
-      "match_date": "2026-12-11T11:40:00+00:00",
+      "match_date": "2026-12-12T19:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 607440,
-      "home_team": "Perth Glory",
-      "away_team": "Melbourne City",
+      "event_id": 605766,
+      "home_team": "Sampdoria",
+      "away_team": "L.R. Vicenza",
       "league": "",
-      "match_date": "2026-12-11T10:45:00+00:00",
+      "match_date": "2026-12-12T18:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 607439,
-      "home_team": "Adelaide United",
-      "away_team": "Macarthur FC",
+      "event_id": 603835,
+      "home_team": "SK Rapid Wien",
+      "away_team": "SV Ried",
       "league": "",
-      "match_date": "2026-12-11T08:40:00+00:00",
+      "match_date": "2026-12-12T18:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 656724,
-      "home_team": "Cruz Azul",
-      "away_team": "CD Guadalajara",
+      "event_id": 655580,
+      "home_team": "Difaâ Hassani El-Jadidi",
+      "away_team": "Hassania d'Agadir",
       "league": "",
-      "match_date": "2026-12-11T02:00:00+00:00",
+      "match_date": "2026-12-12T18:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 375427,
+      "home_team": "Lusitânia Lourosa",
+      "away_team": "Tondela",
+      "league": "",
+      "match_date": "2026-12-12T18:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 220927,
+      "home_team": "Leça FC",
+      "away_team": "USC Paredes",
+      "league": "",
+      "match_date": "2026-12-12T18:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215593,
+      "home_team": "CS Marítimo",
+      "away_team": "Rio Ave",
+      "league": "",
+      "match_date": "2026-12-12T18:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214675,
+      "home_team": "FCSB",
+      "away_team": "ACS Sepsi OSK Sfântu Gheorghe",
+      "league": "",
+      "match_date": "2026-12-12T18:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 210941,
+      "home_team": "SC Heerenveen",
+      "away_team": "Go Ahead Eagles",
+      "league": "",
+      "match_date": "2026-12-12T17:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 654225,
+      "home_team": "Al-Nassr",
+      "away_team": "Al-Shabab",
+      "league": "",
+      "match_date": "2026-12-12T17:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215675,
+      "home_team": "Málaga CF",
+      "away_team": "FC Barcelona",
+      "league": "",
+      "match_date": "2026-12-12T17:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214962,
+      "home_team": "Real Oviedo",
+      "away_team": "Real Sociedad B",
+      "league": "",
+      "match_date": "2026-12-12T17:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 213779,
+      "home_team": "Borussia M'gladbach",
+      "away_team": "Eintracht Frankfurt",
+      "league": "",
+      "match_date": "2026-12-12T17:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209683,
+      "home_team": "Manchester City",
+      "away_team": "Chelsea",
+      "league": "",
+      "match_date": "2026-12-12T17:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212840,
+      "home_team": "RAAL La Louvière",
+      "away_team": "Royal Antwerp FC",
+      "league": "",
+      "match_date": "2026-12-12T17:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656090,
+      "home_team": "Saint Malo",
+      "away_team": "RC Lens",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656089,
+      "home_team": "Montpellier FC",
+      "away_team": "Strasbourg",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656088,
+      "home_team": "FC Toulouse",
+      "away_team": "Paris Saint-Germain",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656087,
+      "home_team": "FC Fleury 91",
+      "away_team": "Le Havre AC",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 650061,
+      "home_team": "FK Železiarne Podbrezová",
+      "away_team": "MŠK Žilina",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605334,
+      "home_team": "FC Hradec Králové",
+      "away_team": "FC Zbrojovka Brno",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 602373,
+      "home_team": "FC Zürich",
+      "away_team": "Grasshopper Club Zürich",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 602372,
+      "home_team": "FC St. Gallen 1879",
+      "away_team": "FC Vaduz",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 210203,
+      "home_team": "Lecce",
+      "away_team": "Sassuolo",
+      "league": "",
+      "match_date": "2026-12-12T17:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607199,
+      "home_team": "Ostiamare",
+      "away_team": "Campobasso FC",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606819,
+      "home_team": "Foggia",
+      "away_team": "Team Altamura",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606818,
+      "home_team": "Casarano",
+      "away_team": "Cosenza",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606435,
+      "home_team": "Renate",
+      "away_team": "Pro Vercelli",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606434,
+      "home_team": "Ospitaletto Franciacorta",
+      "away_team": "Giana Erminio",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606433,
+      "home_team": "AlbinoLeffe",
+      "away_team": "Lecco",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 219832,
+      "home_team": "APO Levadiakos",
+      "away_team": "Asteras Aktor",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211990,
+      "home_team": "Motor Lublin",
+      "away_team": "Widzew Łódź",
+      "league": "",
+      "match_date": "2026-12-12T16:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605760,
+      "home_team": "Cesena",
+      "away_team": "Palermo",
+      "league": "",
+      "match_date": "2026-12-12T16:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 210560,
+      "home_team": "Paris Saint-Germain",
+      "away_team": "Paris FC",
+      "league": "",
+      "match_date": "2026-12-12T16:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 655579,
+      "home_team": "Union Sportive Amal Tiznit",
+      "away_team": "Renaissance Zemamra",
+      "league": "",
+      "match_date": "2026-12-12T16:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 643281,
+      "home_team": "Bodrum FK",
+      "away_team": "Iğdır FK",
+      "league": "",
+      "match_date": "2026-12-12T16:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 603834,
+      "home_team": "WSG Tirol",
+      "away_team": "SCR Altach",
+      "league": "",
+      "match_date": "2026-12-12T16:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 216075,
+      "home_team": "Eyüpspor",
+      "away_team": "Galatasaray",
+      "league": "",
+      "match_date": "2026-12-12T16:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 219835,
+      "home_team": "POT Iraklis",
+      "away_team": "Aris Thessaloniki",
+      "league": "",
+      "match_date": "2026-12-12T15:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215595,
+      "home_team": "Estoril Praia",
+      "away_team": "Santa Clara",
+      "league": "",
+      "match_date": "2026-12-12T15:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215339,
+      "home_team": "Valencia",
+      "away_team": "Fútbol Club Barcelona",
+      "league": "",
+      "match_date": "2026-12-12T15:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 210938,
+      "home_team": "FC Utrecht",
+      "away_team": "Fortuna Sittard",
+      "league": "",
+      "match_date": "2026-12-12T15:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215679,
+      "home_team": "Villarreal",
+      "away_team": "Rayo Vallecano",
+      "league": "",
+      "match_date": "2026-12-12T15:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214955,
+      "home_team": "Cádiz",
+      "away_team": "CE Sabadell",
+      "league": "",
+      "match_date": "2026-12-12T15:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657127,
+      "home_team": "ASA",
+      "away_team": "Falcon-SE FC",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 603969,
+      "home_team": "RFC Seraing",
+      "away_team": "K. Beerschot V.A.",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 603968,
+      "home_team": "Koninklijke Sporting Hasselt",
+      "away_team": "RSCA Futures U23",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 603240,
+      "home_team": "Real SC",
+      "away_team": "GD Portel",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 603224,
+      "home_team": "Estrela Calheta FC",
+      "away_team": "Guarda FC",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224774,
+      "home_team": "Shrewsbury Town",
+      "away_team": "Port Vale",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224773,
+      "home_team": "Salford City",
+      "away_team": "Colchester United",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224772,
+      "home_team": "Rotherham United",
+      "away_team": "Walsall",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224771,
+      "home_team": "Oldham Athletic",
+      "away_team": "Gillingham",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224770,
+      "home_team": "Fleetwood Town",
+      "away_team": "Swindon Town",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224769,
+      "home_team": "Exeter City",
+      "away_team": "Rochdale",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224768,
+      "home_team": "Crawley Town",
+      "away_team": "Newport County",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224767,
+      "home_team": "Cheltenham Town",
+      "away_team": "Crewe Alexandra",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224766,
+      "home_team": "Bristol Rovers",
+      "away_team": "Accrington Stanley",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224765,
+      "home_team": "Barnet",
+      "away_team": "Northampton Town",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224273,
+      "home_team": "Peterborough United",
+      "away_team": "Barnsley",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224272,
+      "home_team": "Oxford United",
+      "away_team": "Blackpool",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224271,
+      "home_team": "Notts County",
+      "away_team": "Plymouth Argyle",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224270,
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Cambridge United",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224269,
+      "home_team": "Mansfield Town",
+      "away_team": "Wycombe Wanderers",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224268,
+      "home_team": "Luton Town",
+      "away_team": "Wigan Athletic",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224267,
+      "home_team": "Huddersfield Town",
+      "away_team": "Leyton Orient",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224266,
+      "home_team": "Doncaster Rovers",
+      "away_team": "Bromley",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224265,
+      "home_team": "Bradford City",
+      "away_team": "AFC Wimbledon",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 220932,
+      "home_team": "Atletico CP",
+      "away_team": "SC Covilhã",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 220929,
+      "home_team": "SC Vianense",
+      "away_team": "AD Marco 09",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 220928,
+      "home_team": "SC São João Ver",
+      "away_team": "CD Trofense",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 219836,
+      "home_team": "PS Kalamata",
+      "away_team": "GFS Panetolikos",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214671,
+      "home_team": "FC Corvinul Hunedoara",
+      "away_team": "FC Botoșani",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214225,
+      "home_team": "Wolverhampton",
+      "away_team": "Millwall",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214224,
+      "home_team": "West Ham United",
+      "away_team": "Bristol City",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214222,
+      "home_team": "Sheffield United",
+      "away_team": "Burnley",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214219,
+      "home_team": "Portsmouth",
+      "away_team": "Birmingham City",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214217,
+      "home_team": "Charlton Athletic",
+      "away_team": "Swansea City",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214216,
+      "home_team": "Cardiff City",
+      "away_team": "Southampton",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214214,
+      "home_team": "Blackburn Rovers",
+      "away_team": "Derby County",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212838,
+      "home_team": "KV Kortrijk",
+      "away_team": "Lommel SK",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211211,
+      "home_team": "Kilmarnock",
+      "away_team": "Dundee FC",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211209,
+      "home_team": "Falkirk FC",
+      "away_team": "Aberdeen",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211208,
+      "home_team": "Dundee United",
+      "away_team": "St. Mirren",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209682,
+      "home_team": "Liverpool FC",
+      "away_team": "Leeds United",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209681,
+      "home_team": "Ipswich Town",
+      "away_team": "Newcastle United",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209680,
+      "home_team": "Hull City",
+      "away_team": "Tottenham Hotspur",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209679,
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "league": "",
+      "match_date": "2026-12-12T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 650060,
+      "home_team": "MFK Skalica",
+      "away_team": "KFC Komárno",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 650059,
+      "home_team": "FC Spartak Trnava",
+      "away_team": "MFK Ružomberok",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 650058,
+      "home_team": "AS Trenčín",
+      "away_team": "MFK Zemplín Michalovce",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 604273,
+      "home_team": "Primeiro de Agosto",
+      "away_team": "Sagrada Esperança",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 604269,
+      "home_team": "Académica Petróleos do Lobito",
+      "away_team": "CD Lunda Sul",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215336,
+      "home_team": "Madrid CFF",
+      "away_team": "FC Badalona Women",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 213784,
+      "home_team": "VfB Stuttgart",
+      "away_team": "1. FC Union Berlin",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 213781,
+      "home_team": "SC Paderborn 07",
+      "away_team": "SV 07 Elversberg",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 213778,
+      "home_team": "Borussia Dortmund",
+      "away_team": "FC Augsburg",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 213776,
+      "home_team": "1. FC Köln",
+      "away_team": "RB Leipzig",
+      "league": "",
+      "match_date": "2026-12-12T14:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 654224,
+      "home_team": "Al-Ettifaq",
+      "away_team": "Al-Hazem",
+      "league": "",
+      "match_date": "2026-12-12T14:25:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605765,
+      "home_team": "Pisa",
+      "away_team": "Ascoli",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605763,
+      "home_team": "Mantova",
+      "away_team": "Benevento",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605762,
+      "home_team": "Juve Stabia",
+      "away_team": "Padova",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605339,
+      "home_team": "SK Artis Brno",
+      "away_team": "Baník Ostrava",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605338,
+      "home_team": "Mladá Boleslav",
+      "away_team": "FK Pardubice",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 604275,
+      "home_team": "Recreativo do Libolo",
+      "away_team": "Kabuscorp SCP",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 375428,
+      "home_team": "Penafiel",
+      "away_team": "Leixões SC",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 220936,
+      "home_team": "UD Santarém",
+      "away_team": "C.F. Os Belenenses",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 210198,
+      "home_team": "Cagliari",
+      "away_team": "Venezia",
+      "league": "",
+      "match_date": "2026-12-12T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607693,
+      "home_team": "VFC La Roche-sur-Yon",
+      "away_team": "FC Fleury",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607691,
+      "home_team": "Quevilly - Rouen Métropole",
+      "away_team": "Aubagne FC",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607690,
+      "home_team": "Le Puy-en-Velay",
+      "away_team": "FC Rouen",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607689,
+      "home_team": "FC Villefranche Beaujolais",
+      "away_team": "Thionville Lusitanos",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607688,
+      "home_team": "FC Versailles 78",
+      "away_team": "US Concarneau",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607687,
+      "home_team": "SC Bastia",
+      "away_team": "Valenciennes",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607686,
+      "home_team": "Amiens SC",
+      "away_team": "Paris 13 Atletico",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607685,
+      "home_team": "AS Cannes",
+      "away_team": "Bourg-en-Bresse",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211992,
+      "home_team": "Wieczysta Kraków",
+      "away_team": "Radomiak Radom",
+      "league": "",
+      "match_date": "2026-12-12T13:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607198,
+      "home_team": "Pineto",
+      "away_team": "Torres",
+      "league": "",
+      "match_date": "2026-12-12T13:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607197,
+      "home_team": "Forlì",
+      "away_team": "Perugia",
+      "league": "",
+      "match_date": "2026-12-12T13:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607196,
+      "home_team": "Atalanta U23",
+      "away_team": "Pianese",
+      "league": "",
+      "match_date": "2026-12-12T13:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606817,
+      "home_team": "Cavese",
+      "away_team": "Inter U23",
+      "league": "",
+      "match_date": "2026-12-12T13:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606816,
+      "home_team": "AZ Picerno",
+      "away_team": "Casertana",
+      "league": "",
+      "match_date": "2026-12-12T13:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 606432,
+      "home_team": "Lumezzane",
+      "away_team": "Treviso",
+      "league": "",
+      "match_date": "2026-12-12T13:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656642,
+      "home_team": "Pallo-Iirot",
+      "away_team": "Kaarinan Pojat",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656641,
+      "home_team": "Jippo Joensuu",
+      "away_team": "KuPS Akatemia",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656565,
+      "home_team": "Club Africain",
+      "away_team": "JS Omrane",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 655922,
+      "home_team": "TSG Hoffenheim",
+      "away_team": "Hamburger SV",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 643284,
+      "home_team": "Pendikspor",
+      "away_team": "Muğlaspor",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 580601,
+      "home_team": "Red Star FC",
+      "away_team": "Grenoble Foot 38",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 580600,
+      "home_team": "Pau FC",
+      "away_team": "Saint-Étienne",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 216073,
+      "home_team": "Alanyaspor",
+      "away_team": "Samsunspor",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 215674,
+      "home_team": "Levante UD",
+      "away_team": "Deportivo Alavés",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214960,
+      "home_team": "Leganés",
+      "away_team": "AD Ceuta",
+      "league": "",
+      "match_date": "2026-12-12T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 655739,
+      "home_team": "Chelsea FC",
+      "away_team": "London City Lionesses",
+      "league": "",
+      "match_date": "2026-12-12T12:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 654223,
+      "home_team": "Neom SC",
+      "away_team": "Al-Taawoun",
+      "league": "",
+      "match_date": "2026-12-12T12:40:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224764,
+      "home_team": "Tranmere Rovers",
+      "away_team": "York City",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224763,
+      "home_team": "Chesterfield",
+      "away_team": "Grimsby Town",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224264,
+      "home_team": "Stevenage",
+      "away_team": "Stockport County",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224263,
+      "home_team": "Burton Albion",
+      "away_team": "Reading",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214676,
+      "home_team": "FK Csíkszereda Miercurea Ciuc",
+      "away_team": "FC Farul Constanța",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214223,
+      "home_team": "Stoke City",
+      "away_team": "West Bromwich Albion",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214221,
+      "home_team": "Queens Park Rangers",
+      "away_team": "Watford",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214220,
+      "home_team": "Preston North End",
+      "away_team": "Middlesbrough",
+      "league": "",
+      "match_date": "2026-12-12T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 602753,
+      "home_team": "Holstein Kiel",
+      "away_team": "Hannover 96",
+      "league": "",
+      "match_date": "2026-12-12T12:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 602752,
+      "home_team": "Hertha BSC",
+      "away_team": "Darmstadt 98",
+      "league": "",
+      "match_date": "2026-12-12T12:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 602751,
+      "home_team": "Eintracht Braunschweig",
+      "away_team": "Karlsruher SC",
+      "league": "",
+      "match_date": "2026-12-12T12:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657145,
+      "home_team": "FC Lahti",
+      "away_team": "Reipas",
+      "league": "",
+      "match_date": "2026-12-12T11:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 655921,
+      "home_team": "SV Werder Bremen",
+      "away_team": "Eintracht Frankfurt",
+      "league": "",
+      "match_date": "2026-12-12T11:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 375425,
+      "home_team": "Feirense",
+      "away_team": "União de Leiria",
+      "league": "",
+      "match_date": "2026-12-12T11:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 643286,
+      "home_team": "Sivasspor",
+      "away_team": "Fatih Karagümrük",
+      "league": "",
+      "match_date": "2026-12-12T10:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 643283,
+      "home_team": "Keçiörengücü",
+      "away_team": "Mardin 1969 Spor",
+      "league": "",
+      "match_date": "2026-12-12T10:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 216074,
+      "home_team": "Erzurumspor FK",
+      "away_team": "Kasımpaşa",
+      "league": "",
+      "match_date": "2026-12-12T10:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656661,
+      "home_team": "TPS Akatemia",
+      "away_team": "Pargas IF",
+      "league": "",
+      "match_date": "2026-12-12T09:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607443,
+      "home_team": "Melbourne Victory",
+      "away_team": "Newcastle Jets",
+      "league": "",
+      "match_date": "2026-12-12T08:40:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212367,
+      "home_team": "Gamba Osaka",
+      "away_team": "Tokyo Verdy",
+      "league": "",
+      "match_date": "2026-12-12T07:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607442,
+      "home_team": "Central Coast Mariners",
+      "away_team": "Brisbane Roar",
+      "league": "",
+      "match_date": "2026-12-12T06:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656672,
+      "home_team": "Gwangju FC",
+      "away_team": "Seoul E-Land FC",
+      "league": "",
+      "match_date": "2026-12-12T05:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212371,
+      "home_team": "Shimizu S-Pulse",
+      "away_team": "Vissel Kobe",
+      "league": "",
+      "match_date": "2026-12-12T05:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212365,
+      "home_team": "Cerezo Osaka",
+      "away_team": "Machida Zelvia",
+      "league": "",
+      "match_date": "2026-12-12T05:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607441,
+      "home_team": "Auckland FC",
+      "away_team": "Sydney FC",
+      "league": "",
+      "match_date": "2026-12-12T04:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 656294,
+      "home_team": "Pumas UNAM",
+      "away_team": "Club América",
+      "league": "",
+      "match_date": "2026-12-12T01:00:00+00:00",
       "status": "pending"
     }
   ]
