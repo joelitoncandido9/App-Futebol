@@ -1,70 +1,30 @@
 {
-  "generated_at": "2026-12-24T16:10:37.307846",
-  "match_date": "2026-12-24",
-  "total_matches": 8,
+  "generated_at": "2026-12-25T16:17:51.751759",
+  "match_date": "2026-12-25",
+  "total_matches": 3,
   "predictions": [
     {
-      "event_id": 657397,
-      "home_team": "Raja Club Athletic",
-      "away_team": "Wydad Casablanca",
+      "event_id": 657398,
+      "home_team": "Kawkab Athletic Club Marrakech",
+      "away_team": "Fath Union Sport",
       "league": "",
-      "match_date": "2026-12-24T18:00:00+00:00",
+      "match_date": "2026-12-25T16:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 656675,
-      "home_team": "Beşiktaş JK",
-      "away_team": "Eskişehirspor",
+      "event_id": 657162,
+      "home_team": "CA Bizertin",
+      "away_team": "PS Sakiet Eddaïer",
       "league": "",
-      "match_date": "2026-12-24T17:30:00+00:00",
+      "match_date": "2026-12-25T13:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 656676,
-      "home_team": "Trabzonspor",
-      "away_team": "Sebat Spor Kulübü",
+      "event_id": 657161,
+      "home_team": "Stade Tunisien",
+      "away_team": "JS Omrane",
       "league": "",
-      "match_date": "2026-12-24T16:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 657427,
-      "home_team": "Göztepe",
-      "away_team": "Çorum FK",
-      "league": "",
-      "match_date": "2026-12-24T14:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 657160,
-      "home_team": "Olympique Béja",
-      "away_team": "CS Sfaxien",
-      "league": "",
-      "match_date": "2026-12-24T13:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 656686,
-      "home_team": "Keçiörengücü",
-      "away_team": "Kocaelispor",
-      "league": "",
-      "match_date": "2026-12-24T12:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 656687,
-      "home_team": "Gaziantep FK",
-      "away_team": "Balıkesirspor",
-      "league": "",
-      "match_date": "2026-12-24T10:00:00+00:00",
-      "status": "pending"
-    },
-    {
-      "event_id": 657546,
-      "home_team": "Venados",
-      "away_team": "Club América",
-      "league": "",
-      "match_date": "2026-12-24T01:00:00+00:00",
+      "match_date": "2026-12-25T13:00:00+00:00",
       "status": "pending"
     }
   ]
