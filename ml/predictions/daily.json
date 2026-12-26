@@ -1,30 +1,606 @@
 {
-  "generated_at": "2026-12-25T16:17:51.751759",
-  "match_date": "2026-12-25",
-  "total_matches": 3,
+  "generated_at": "2026-12-26T15:32:59.199372",
+  "match_date": "2026-12-26",
+  "total_matches": 75,
   "predictions": [
     {
-      "event_id": 657398,
-      "home_team": "Kawkab Athletic Club Marrakech",
-      "away_team": "Fath Union Sport",
+      "event_id": 657401,
+      "home_team": "CODM Meknès",
+      "away_team": "Maghreb Fes",
       "league": "",
-      "match_date": "2026-12-25T16:00:00+00:00",
+      "match_date": "2026-12-26T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 657162,
-      "home_team": "CA Bizertin",
-      "away_team": "PS Sakiet Eddaïer",
+      "event_id": 209703,
+      "home_team": "Newcastle United",
+      "away_team": "Manchester City",
       "league": "",
-      "match_date": "2026-12-25T13:00:00+00:00",
+      "match_date": "2026-12-26T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 657161,
-      "home_team": "Stade Tunisien",
-      "away_team": "JS Omrane",
+      "event_id": 212861,
+      "home_team": "Standard Liège",
+      "away_team": "Royale Union Saint-Gilloise",
       "league": "",
-      "match_date": "2026-12-25T13:00:00+00:00",
+      "match_date": "2026-12-26T19:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212859,
+      "home_team": "RAAL La Louvière",
+      "away_team": "SK Beveren",
+      "league": "",
+      "match_date": "2026-12-26T19:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657400,
+      "home_team": "Moghreb Atlético Tetuán",
+      "away_team": "AS FAR Rabat",
+      "league": "",
+      "match_date": "2026-12-26T18:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211223,
+      "home_team": "Kilmarnock",
+      "away_team": "Rangers",
+      "league": "",
+      "match_date": "2026-12-26T17:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209700,
+      "home_team": "Hull City",
+      "away_team": "Liverpool FC",
+      "league": "",
+      "match_date": "2026-12-26T17:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212858,
+      "home_team": "Oud-Heverlee Leuven",
+      "away_team": "KVC Westerlo",
+      "league": "",
+      "match_date": "2026-12-26T17:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 605788,
+      "home_team": "US Avellino 1912",
+      "away_team": "Juve Stabia",
+      "league": "",
+      "match_date": "2026-12-26T16:15:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657399,
+      "home_team": "Union Touarga Sport",
+      "away_team": "Renaissance Zemamra",
+      "league": "",
+      "match_date": "2026-12-26T16:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657674,
+      "home_team": "Partick Thistle",
+      "away_team": "Queen's Park FC",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657673,
+      "home_team": "Livingston",
+      "away_team": "Stenhousemuir",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657672,
+      "home_team": "Dunfermline Athletic",
+      "away_team": "Raith Rovers",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588387,
+      "home_team": "Yeovil Town",
+      "away_team": "Sutton United",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588386,
+      "home_team": "Southend United",
+      "away_team": "Hornchurch",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588385,
+      "home_team": "Solihull Moors",
+      "away_team": "Tamworth",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588384,
+      "home_team": "Scunthorpe United",
+      "away_team": "Altrincham FC",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588383,
+      "home_team": "Kidderminster Harriers",
+      "away_team": "Forest Green Rovers",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588382,
+      "home_team": "Hartlepool United",
+      "away_team": "Boston United",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588381,
+      "home_team": "Harrogate Town",
+      "away_team": "FC Halifax Town",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588380,
+      "home_team": "Gateshead",
+      "away_team": "Carlisle United",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588378,
+      "home_team": "Boreham Wood",
+      "away_team": "Wealdstone",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588377,
+      "home_team": "Barrow AFC",
+      "away_team": "AFC Fylde",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224798,
+      "home_team": "Tranmere Rovers",
+      "away_team": "Accrington Stanley",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224797,
+      "home_team": "Shrewsbury Town",
+      "away_team": "Swindon Town",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224796,
+      "home_team": "Salford City",
+      "away_team": "Grimsby Town",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224795,
+      "home_team": "Rotherham United",
+      "away_team": "Rochdale",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224794,
+      "home_team": "Oldham Athletic",
+      "away_team": "York City",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224793,
+      "home_team": "Fleetwood Town",
+      "away_team": "Crewe Alexandra",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224792,
+      "home_team": "Exeter City",
+      "away_team": "Newport County",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224791,
+      "home_team": "Crawley Town",
+      "away_team": "Gillingham",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224790,
+      "home_team": "Chesterfield",
+      "away_team": "Northampton Town",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224789,
+      "home_team": "Cheltenham Town",
+      "away_team": "Port Vale",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224788,
+      "home_team": "Bristol Rovers",
+      "away_team": "Walsall",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224787,
+      "home_team": "Barnet",
+      "away_team": "Colchester United",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224297,
+      "home_team": "Stevenage",
+      "away_team": "Reading",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224296,
+      "home_team": "Peterborough United",
+      "away_team": "Wycombe Wanderers",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224295,
+      "home_team": "Oxford United",
+      "away_team": "Plymouth Argyle",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224294,
+      "home_team": "Notts County",
+      "away_team": "Cambridge United",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224293,
+      "home_team": "Milton Keynes Dons",
+      "away_team": "Leyton Orient",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224292,
+      "home_team": "Mansfield Town",
+      "away_team": "Barnsley",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224291,
+      "home_team": "Luton Town",
+      "away_team": "Bromley",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224290,
+      "home_team": "Leicester City",
+      "away_team": "AFC Wimbledon",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224289,
+      "home_team": "Huddersfield Town",
+      "away_team": "Blackpool",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224288,
+      "home_team": "Doncaster Rovers",
+      "away_team": "Wigan Athletic",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224287,
+      "home_team": "Burton Albion",
+      "away_team": "Sheffield Wednesday",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224286,
+      "home_team": "Bradford City",
+      "away_team": "Stockport County",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214249,
+      "home_team": "Wolverhampton",
+      "away_team": "Swansea City",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214248,
+      "home_team": "West Ham United",
+      "away_team": "Norwich City",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214247,
+      "home_team": "Stoke City",
+      "away_team": "Wrexham",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214245,
+      "home_team": "Queens Park Rangers",
+      "away_team": "Bristol City",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214244,
+      "home_team": "Preston North End",
+      "away_team": "Derby County",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214243,
+      "home_team": "Portsmouth",
+      "away_team": "Watford",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214242,
+      "home_team": "Lincoln City",
+      "away_team": "West Bromwich Albion",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214241,
+      "home_team": "Charlton Athletic",
+      "away_team": "Southampton",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214240,
+      "home_team": "Cardiff City",
+      "away_team": "Millwall",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214238,
+      "home_team": "Blackburn Rovers",
+      "away_team": "Birmingham City",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212856,
+      "home_team": "KV Kortrijk",
+      "away_team": "Cercle Brugge",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211224,
+      "home_team": "St. Johnstone",
+      "away_team": "Aberdeen",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211221,
+      "home_team": "Falkirk FC",
+      "away_team": "Dundee United",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211220,
+      "home_team": "Dundee FC",
+      "away_team": "St. Mirren",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 211219,
+      "home_team": "Celtic",
+      "away_team": "Motherwell",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209704,
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Bournemouth",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209701,
+      "home_team": "Ipswich Town",
+      "away_team": "Brentford",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209699,
+      "home_team": "Fulham",
+      "away_team": "Brighton & Hove Albion",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209698,
+      "home_team": "Everton",
+      "away_team": "Sunderland",
+      "league": "",
+      "match_date": "2026-12-26T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657165,
+      "home_team": "ES Hammam-Sousse",
+      "away_team": "Avenir Sportif De La Marsa",
+      "league": "",
+      "match_date": "2026-12-26T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 657163,
+      "home_team": "US Ben Guerdane",
+      "away_team": "Espérance Sportive De Tunis",
+      "league": "",
+      "match_date": "2026-12-26T13:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588379,
+      "home_team": "Eastleigh",
+      "away_team": "Worthing FC",
+      "league": "",
+      "match_date": "2026-12-26T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 588376,
+      "home_team": "Aldershot Town",
+      "away_team": "Woking",
+      "league": "",
+      "match_date": "2026-12-26T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214246,
+      "home_team": "Sheffield United",
+      "away_team": "Middlesbrough",
+      "league": "",
+      "match_date": "2026-12-26T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214239,
+      "home_team": "Bolton Wanderers",
+      "away_team": "Burnley",
+      "league": "",
+      "match_date": "2026-12-26T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 212853,
+      "home_team": "Club Brugge KV",
+      "away_team": "RC Sporting Charleroi",
+      "league": "",
+      "match_date": "2026-12-26T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 209695,
+      "home_team": "Aston Villa",
+      "away_team": "Leeds United",
+      "league": "",
+      "match_date": "2026-12-26T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607452,
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Newcastle Jets",
+      "league": "",
+      "match_date": "2026-12-26T08:40:00+00:00",
       "status": "pending"
     }
   ]
