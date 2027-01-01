@@ -1,46 +1,310 @@
 {
-  "generated_at": "2026-12-31T16:59:54.125518",
-  "match_date": "2026-12-31",
-  "total_matches": 5,
+  "generated_at": "2027-01-01T17:08:58.341641",
+  "match_date": "2027-01-01",
+  "total_matches": 38,
   "predictions": [
     {
-      "event_id": 654235,
-      "home_team": "Al-Ittihad",
-      "away_team": "Al-Taawoun",
+      "event_id": 209720,
+      "home_team": "Leeds United",
+      "away_team": "Everton",
       "league": "",
-      "match_date": "2026-12-31T17:00:00+00:00",
+      "match_date": "2027-01-01T20:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 654234,
-      "home_team": "Al-Kholood",
-      "away_team": "Al-Hazem",
+      "event_id": 214264,
+      "home_team": "Burnley",
+      "away_team": "Sheffield United",
       "league": "",
-      "match_date": "2026-12-31T15:10:00+00:00",
+      "match_date": "2027-01-01T17:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 654349,
-      "home_team": "Al-Ettifaq",
-      "away_team": "Al-Fayha",
+      "event_id": 654350,
+      "home_team": "Al-Nassr",
+      "away_team": "Al-Hilal",
       "league": "",
-      "match_date": "2026-12-31T13:10:00+00:00",
+      "match_date": "2027-01-01T16:30:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 656542,
-      "home_team": "Felgueiras",
-      "away_team": "CF Estrela Amadora",
+      "event_id": 224820,
+      "home_team": "York City",
+      "away_team": "Salford City",
       "league": "",
-      "match_date": "2026-12-31T11:00:00+00:00",
+      "match_date": "2027-01-01T15:00:00+00:00",
       "status": "pending"
     },
     {
-      "event_id": 607458,
-      "home_team": "Central Coast Mariners",
-      "away_team": "Melbourne City",
+      "event_id": 224819,
+      "home_team": "Walsall",
+      "away_team": "Cheltenham Town",
       "league": "",
-      "match_date": "2026-12-31T08:00:00+00:00",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224818,
+      "home_team": "Swindon Town",
+      "away_team": "Crawley Town",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224817,
+      "home_team": "Rochdale",
+      "away_team": "Chesterfield",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224816,
+      "home_team": "Port Vale",
+      "away_team": "Fleetwood Town",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224815,
+      "home_team": "Newport County",
+      "away_team": "Barnet",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224814,
+      "home_team": "Grimsby Town",
+      "away_team": "Tranmere Rovers",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224813,
+      "home_team": "Crewe Alexandra",
+      "away_team": "Oldham Athletic",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224812,
+      "home_team": "Colchester United",
+      "away_team": "Rotherham United",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224811,
+      "home_team": "Accrington Stanley",
+      "away_team": "Shrewsbury Town",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224318,
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Leicester City",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224317,
+      "home_team": "Wigan Athletic",
+      "away_team": "Bradford City",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224316,
+      "home_team": "Sheffield Wednesday",
+      "away_team": "Huddersfield Town",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224315,
+      "home_team": "Reading",
+      "away_team": "Milton Keynes Dons",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224314,
+      "home_team": "Leyton Orient",
+      "away_team": "Oxford United",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224313,
+      "home_team": "Bromley",
+      "away_team": "Stevenage",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224312,
+      "home_team": "Blackpool",
+      "away_team": "Doncaster Rovers",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224311,
+      "home_team": "Barnsley",
+      "away_team": "Notts County",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 224310,
+      "home_team": "AFC Wimbledon",
+      "away_team": "Peterborough United",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214273,
+      "home_team": "Wrexham",
+      "away_team": "Bolton Wanderers",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214272,
+      "home_team": "West Bromwich Albion",
+      "away_team": "Stoke City",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214271,
+      "home_team": "Watford",
+      "away_team": "Queens Park Rangers",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214270,
+      "home_team": "Swansea City",
+      "away_team": "Charlton Athletic",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214269,
+      "home_team": "Southampton",
+      "away_team": "Cardiff City",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214268,
+      "home_team": "Norwich City",
+      "away_team": "Lincoln City",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214266,
+      "home_team": "Middlesbrough",
+      "away_team": "Preston North End",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214265,
+      "home_team": "Derby County",
+      "away_team": "Blackburn Rovers",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214263,
+      "home_team": "Bristol City",
+      "away_team": "West Ham United",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214262,
+      "home_team": "Birmingham City",
+      "away_team": "Portsmouth",
+      "league": "",
+      "match_date": "2027-01-01T15:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 654237,
+      "home_team": "Neom SC",
+      "away_team": "Al-Ahli",
+      "league": "",
+      "match_date": "2027-01-01T14:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 654236,
+      "home_team": "Abha",
+      "away_team": "Al-Fateh",
+      "league": "",
+      "match_date": "2027-01-01T12:50:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 214267,
+      "home_team": "Millwall",
+      "away_team": "Wolverhampton",
+      "league": "",
+      "match_date": "2027-01-01T12:30:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607460,
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Macarthur FC",
+      "league": "",
+      "match_date": "2027-01-01T08:00:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 661341,
+      "home_team": "Kashima Antlers",
+      "away_team": "Gamba Osaka",
+      "league": "",
+      "match_date": "2027-01-01T04:45:00+00:00",
+      "status": "pending"
+    },
+    {
+      "event_id": 607459,
+      "home_team": "Auckland FC",
+      "away_team": "Adelaide United",
+      "league": "",
+      "match_date": "2027-01-01T04:00:00+00:00",
       "status": "pending"
     }
   ]
